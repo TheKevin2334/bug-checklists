@@ -1,0 +1,15 @@
+{
+  "name": "pentest-redirect-server",
+  "version": "1.0.0",
+  "description": "Simple Node.js server for index.html and custom message",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["nodejs", "server", "pentesting"],
+  "author": "Ayush",
+  "license": "MIT",
+  "engines": {
+    "node": "20.x"
+  }
+}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hacker Bug Checklist</title>
+<style>
+html, body {
+    margin: 0;
+    height: 100%;
+    font-family: monospace;
+    background: black;
+    color: #00ff00;
+    overflow: hidden;
+}
+
+/* Canvas full screen */
+canvas#matrix {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+/* Buttons */
+#buttons {
+    position: relative;
+    z-index: 2;
+    height: 60px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #00ff00;
+    color: black;
+    border: none;
+    margin: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #00cc00;
+}
+
+/* Container for panels */
+.container {
+    display: flex;
+    gap: 20px;
+    height: calc(100vh - 60px);
+    padding: 10px 20px;
+    position: relative;
+    z-index: 2; /* panels above canvas */
+}
+
+.left-panel, .right-panel {
+    flex: 1;
+    overflow-y: auto;
+    border: 1px solid #00ff00;
+    background: rgba(0,0,0,0.3); /* semi-transparent to see matrix */
+    padding: 10px;
+}
+
+/* Bug list */
+ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+li {
+    margin-bottom: 6px;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+li.selected {
+    background: rgba(0,255,0,0.2);
+}
+
+a {
+    color: #00ff00;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<div id="buttons">
+    <button id="refreshBtn">Refresh Checklist</button>
+    <button id="clearBtn">Clear All</button>
+</div>
+
+<div class="container">
+    <div class="left-panel">
+        <ul id="bugList"></ul>
+    </div>
+    <div class="right-panel" id="bugSteps">
+        <h3>Click a bug on the left to see steps/reference here</h3>
+    </div>
+</div>
+
+<script>
+// --- MATRIX EFFECT ---
+const canvas = document.getElementById('matrix');
+const ctx = canvas.getContext('2d');
+
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+window.addEventListener('resize', resizeCanvas);
+resizeCanvas();
+
+const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()<>?/\\|";
+const fontSize = 16;
+const columns = Math.floor(canvas.width / fontSize);
+const drops = Array(columns).fill(1);
+
+function drawMatrix() {
+    ctx.fillStyle = "rgba(0,0,0,0.05)";
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle = "#00ff00";
+    ctx.font = fontSize + "px monospace";
+
+    for (let i = 0; i < drops.length; i++) {
+        const text = letters.charAt(Math.floor(Math.random() * letters.length));
+        ctx.fillText(text, i*fontSize, drops[i]*fontSize);
+
+        if(drops[i]*fontSize > canvas.height && Math.random() > 0.975) drops[i] = 0;
+        drops[i]++;
+    }
+
+    requestAnimationFrame(drawMatrix);
+}
+drawMatrix();
+
+// --- BUG LIST ---
+async function loadBugs() {
+    const bugList = document.getElementById('bugList');
+    const bugSteps = document.getElementById('bugSteps');
+    bugList.innerHTML = '<li>Loading...</li>';
+    bugSteps.innerHTML = '<h3>Click a bug on the left to see steps/reference here</h3>';
+
+    try {
+        const response = await fetch('bugs_500.txt');
+        const text = await response.text();
+        const lines = text.split('\n').filter(line => line.trim() !== '');
+        bugList.innerHTML = '';
+
+        lines.forEach((line) => {
+            const [bug, reference] = line.split('|').map(item => item.trim());
+            const li = document.createElement('li');
+
+            const checkbox = document.createElement('input');
+            checkbox.type = 'checkbox';
+            checkbox.addEventListener('click', e => e.stopPropagation());
+
+            const label = document.createElement('label');
+            label.appendChild(checkbox);
+            const strong = document.createElement('strong');
+            strong.textContent = bug;
+            label.appendChild(strong);
+
+            li.appendChild(label);
+
+            li.addEventListener('click', () => {
+                document.querySelectorAll('#bugList li').forEach(el => el.classList.remove('selected'));
+                li.classList.add('selected');
+                bugSteps.innerHTML = `<h3>${bug}</h3><p>Reference / Steps: <a href="${reference}" target="_blank">${reference}</a></p>`;
+            });
+
+            bugList.appendChild(li);
+        });
+    } catch(err) {
+        bugList.innerHTML = `<li>Error loading bugs.txt: ${err}</li>`;
+    }
+}
+
+document.getElementById('refreshBtn').addEventListener('click', loadBugs);
+document.getElementById('clearBtn').addEventListener('click', () => {
+    document.querySelectorAll('#bugList input[type="checkbox"]').forEach(cb => cb.checked = false);
+});
+
+loadBugs();
+</script>
+
+</body>
+</html>

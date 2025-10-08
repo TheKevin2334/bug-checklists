@@ -1,0 +1,500 @@
+Blind SQL Injection #1 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #2 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #3 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #4 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #5 | https://owasp.org/www-community/attacks/csrf
+Command Injection #6 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #7 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #8 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #9 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #10 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #11 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #12 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #13 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #14 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #15 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #16 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #17 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #18 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #19 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #20 | https://owasp.org/www-community/attacks/csrf
+Command Injection #21 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #22 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #23 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #24 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #25 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #26 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #27 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #28 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #29 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #30 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #31 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #32 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #33 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #34 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #35 | https://owasp.org/www-community/attacks/csrf
+Command Injection #36 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #37 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #38 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #39 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #40 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #41 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #42 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #43 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #44 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #45 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #46 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #47 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #48 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #49 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #50 | https://owasp.org/www-community/attacks/csrf
+Command Injection #51 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #52 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #53 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #54 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #55 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #56 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #57 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #58 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #59 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #60 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #61 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #62 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #63 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #64 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #65 | https://owasp.org/www-community/attacks/csrf
+Command Injection #66 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #67 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #68 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #69 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #70 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #71 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #72 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #73 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #74 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #75 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #76 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #77 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #78 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #79 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #80 | https://owasp.org/www-community/attacks/csrf
+Command Injection #81 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #82 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #83 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #84 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #85 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #86 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #87 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #88 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #89 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #90 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #91 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #92 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #93 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #94 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #95 | https://owasp.org/www-community/attacks/csrf
+Command Injection #96 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #97 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #98 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #99 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #100 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #101 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #102 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #103 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #104 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #105 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #106 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #107 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #108 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #109 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #110 | https://owasp.org/www-community/attacks/csrf
+Command Injection #111 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #112 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #113 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #114 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #115 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #116 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #117 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #118 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #119 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #120 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #121 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #122 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #123 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #124 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #125 | https://owasp.org/www-community/attacks/csrf
+Command Injection #126 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #127 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #128 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #129 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #130 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #131 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #132 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #133 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #134 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #135 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #136 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #137 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #138 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #139 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #140 | https://owasp.org/www-community/attacks/csrf
+Command Injection #141 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #142 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #143 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #144 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #145 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #146 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #147 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #148 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #149 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #150 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #151 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #152 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #153 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #154 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #155 | https://owasp.org/www-community/attacks/csrf
+Command Injection #156 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #157 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #158 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #159 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #160 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #161 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #162 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #163 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #164 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #165 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #166 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #167 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #168 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #169 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #170 | https://owasp.org/www-community/attacks/csrf
+Command Injection #171 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #172 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #173 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #174 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #175 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #176 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #177 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #178 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #179 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #180 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #181 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #182 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #183 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #184 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #185 | https://owasp.org/www-community/attacks/csrf
+Command Injection #186 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #187 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #188 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #189 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #190 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #191 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #192 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #193 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #194 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #195 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #196 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #197 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #198 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #199 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #200 | https://owasp.org/www-community/attacks/csrf
+Command Injection #201 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #202 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #203 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #204 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #205 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #206 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #207 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #208 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #209 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #210 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #211 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #212 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #213 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #214 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #215 | https://owasp.org/www-community/attacks/csrf
+Command Injection #216 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #217 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #218 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #219 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #220 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #221 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #222 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #223 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #224 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #225 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #226 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #227 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #228 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #229 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #230 | https://owasp.org/www-community/attacks/csrf
+Command Injection #231 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #232 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #233 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #234 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #235 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #236 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #237 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #238 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #239 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #240 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #241 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #242 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #243 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #244 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #245 | https://owasp.org/www-community/attacks/csrf
+Command Injection #246 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #247 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #248 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #249 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #250 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #251 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #252 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #253 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #254 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #255 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #256 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #257 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #258 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #259 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #260 | https://owasp.org/www-community/attacks/csrf
+Command Injection #261 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #262 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #263 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #264 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #265 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #266 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #267 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #268 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #269 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #270 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #271 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #272 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #273 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #274 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #275 | https://owasp.org/www-community/attacks/csrf
+Command Injection #276 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #277 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #278 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #279 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #280 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #281 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #282 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #283 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #284 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #285 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #286 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #287 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #288 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #289 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #290 | https://owasp.org/www-community/attacks/csrf
+Command Injection #291 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #292 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #293 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #294 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #295 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #296 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #297 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #298 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #299 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #300 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #301 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #302 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #303 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #304 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #305 | https://owasp.org/www-community/attacks/csrf
+Command Injection #306 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #307 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #308 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #309 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #310 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #311 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #312 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #313 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #314 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #315 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #316 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #317 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #318 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #319 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #320 | https://owasp.org/www-community/attacks/csrf
+Command Injection #321 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #322 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #323 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #324 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #325 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #326 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #327 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #328 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #329 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #330 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #331 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #332 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #333 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #334 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #335 | https://owasp.org/www-community/attacks/csrf
+Command Injection #336 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #337 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #338 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #339 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #340 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #341 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #342 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #343 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #344 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #345 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #346 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #347 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #348 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #349 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #350 | https://owasp.org/www-community/attacks/csrf
+Command Injection #351 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #352 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #353 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #354 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #355 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #356 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #357 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #358 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #359 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #360 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #361 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #362 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #363 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #364 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #365 | https://owasp.org/www-community/attacks/csrf
+Command Injection #366 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #367 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #368 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #369 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #370 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #371 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #372 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #373 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #374 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #375 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #376 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #377 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #378 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #379 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #380 | https://owasp.org/www-community/attacks/csrf
+Command Injection #381 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #382 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #383 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #384 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #385 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #386 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #387 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #388 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #389 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #390 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #391 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #392 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #393 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #394 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #395 | https://owasp.org/www-community/attacks/csrf
+Command Injection #396 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #397 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #398 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #399 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #400 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #401 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #402 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #403 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #404 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #405 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #406 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #407 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #408 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #409 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #410 | https://owasp.org/www-community/attacks/csrf
+Command Injection #411 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #412 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #413 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #414 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #415 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #416 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #417 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #418 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #419 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #420 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #421 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #422 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #423 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #424 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #425 | https://owasp.org/www-community/attacks/csrf
+Command Injection #426 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #427 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #428 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #429 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #430 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #431 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #432 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #433 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #434 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #435 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #436 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #437 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #438 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #439 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #440 | https://owasp.org/www-community/attacks/csrf
+Command Injection #441 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #442 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #443 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #444 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #445 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #446 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #447 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #448 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #449 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #450 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #451 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #452 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #453 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #454 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #455 | https://owasp.org/www-community/attacks/csrf
+Command Injection #456 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #457 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #458 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #459 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #460 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #461 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #462 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #463 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #464 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #465 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #466 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #467 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #468 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #469 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #470 | https://owasp.org/www-community/attacks/csrf
+Command Injection #471 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #472 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #473 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #474 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #475 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #476 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #477 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #478 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #479 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #480 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #481 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #482 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #483 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #484 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #485 | https://owasp.org/www-community/attacks/csrf
+Command Injection #486 | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+OS Command Injection #487 | https://portswigger.net/web-security/command-injection
+Remote File Inclusion (RFI) #488 | https://owasp.org/www-community/vulnerabilities/Remote_File_Inclusion
+Local File Inclusion (LFI) #489 | https://owasp.org/www-community/vulnerabilities/Local_File_Inclusion
+Open Redirect #490 | https://owasp.org/www-community/attacks/Open_Redirect
+Insecure Direct Object References (IDOR) #491 | https://owasp.org/www-community/attacks/Insecure_Direct_Object_Reference
+Server-Side Template Injection (SSTI) #492 | https://portswigger.net/web-security/server-side-template-injection
+SSRF #493 | https://owasp.org/www-community/attacks/Server_Side_Request_Forgery
+Security Misconfiguration #494 | https://owasp.org/www-community/vulnerabilities/Security_Misconfiguration
+SQL Injection #495 | https://portswigger.net/web-security/sql-injection
+Blind SQL Injection #496 | https://portswigger.net/web-security/sql-injection/blind
+Stored XSS #497 | https://owasp.org/www-community/attacks/xss/
+Reflected XSS #498 | https://portswigger.net/web-security/cross-site-scripting
+DOM-based XSS #499 | https://owasp.org/www-community/attacks/DOM_Based_XSS
+CSRF #500 | https://owasp.org/www-community/attacks/csrf
